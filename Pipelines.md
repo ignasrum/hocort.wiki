@@ -17,6 +17,7 @@
 | Kraken2Bowtie2       | Linux, Mac OS    |
 | Minimap2             | Linux, Mac OS    |
 | STAR                 | Linux, Mac OS    |
+| BBMap                | Linux, Mac OS    |
 
 # Speed
 | Pipeline             | Speed (few reads) | Speed (many reads) |
@@ -31,6 +32,7 @@
 | Kraken2Bowtie2       | 4 ★★★★            |                    |
 | Minimap2             | 3 ★★★             |                    |
 | STAR                 | 1 ★               |                    |
+| BBMap                | 1 ★               |                    |
 
 # Sensitivity
 | Pipeline             | Sensitivity (short reads) | Sensitivity (long reads) |
@@ -45,6 +47,7 @@
 | Kraken2Bowtie2       |                           |                          |
 | Minimap2             |                           |                          |
 | STAR                 |                           |                          |
+| BBMap                |                           |                          |
 
 # Notes
 | Pipeline             | Notes                       |
@@ -59,3 +62,4 @@
 | Kraken2Bowtie2       |                             |
 | Minimap2             |                             |
 | STAR                 |                             |
+| BBMap                |                             |
