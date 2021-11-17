@@ -38,7 +38,7 @@ Now install HoCoRT using the following command:
 pip install "git+https://github.com/ignasrum/hocort.git"
 ```
 
-After installing all the tools and dependencies you may deactivate and reactivate the conda environment for Python to pick up pysam and other dependencies:
+After installing all the tools and dependencies you may need to deactivate and reactivate the conda environment for Python to pick up pysam and other dependencies:
 ```
 conda deactivate && conda activate hocort
 ```
