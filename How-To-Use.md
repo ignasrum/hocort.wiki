@@ -1,6 +1,8 @@
 # Contents
 * [Installation through bioconda](#installation-through-bioconda)
 * [Manual Installation](#manual-installation)
+* [Single end run](#single-end-run)
+* [Paired end run](#paired-end-run)
 * [Typical usage](#typical-usage)
 * [Advanced usage](#advanced-usage)
 
@@ -47,6 +49,12 @@ Then run it using the following command:
 ```
 hocort
 ```
+
+# Single end run
+test
+
+# Paired end run
+test
 
 # Typical usage
 Help message:
