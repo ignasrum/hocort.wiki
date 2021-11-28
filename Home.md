@@ -1,4 +1,4 @@
-![hocort logo](https://github.com/ignasrum/hocort/blob/main/docs/images/logo.png)
+# HoCoRT
 * [What is HoCoRT?](#what-is-hocort)
 * [What problem does HoCoRT solve?](#what-problem-does-hocort-solve)
 * [How does HoCoRT accomplish its goals?](#how-does-hocort-accomplish-its-goals)
