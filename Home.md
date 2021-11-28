@@ -1,4 +1,8 @@
 # HoCoRT
+<strong>Ho</strong>st <strong>Co</strong>ntamination <strong>R</strong>emoval <strong>T</strong>ool (<strong>HoCoRT</strong>)
+
+A host contamination removal tool for Linux and Mac OS
+
 * [What is HoCoRT?](#what-is-hocort)
 * [What problem does HoCoRT solve?](#what-problem-does-hocort-solve)
 * [How does HoCoRT accomplish its goals?](#how-does-hocort-accomplish-its-goals)
