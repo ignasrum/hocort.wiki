@@ -1,6 +1,7 @@
 # Contents
 * [Installation through bioconda](#installation-through-bioconda)
 * [Manual Installation](#manual-installation)
+* [Building indices](#building-indices)
 * [Single end run](#single-end-run)
 * [Paired end run](#paired-end-run)
 * [Typical usage](#typical-usage)
@@ -40,6 +41,9 @@ Run HoCoRT using the following command:
 ```
 hocort
 ```
+
+# Building indices
+test
 
 # Single end run
 test
