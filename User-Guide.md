@@ -14,7 +14,7 @@ Install through bioconda:
 conda install -c bioconda hocort
 ```
 
-Then run it using the following command:
+Run HoCoRT using the following command:
 ```
 hocort
 ```
@@ -36,7 +36,7 @@ The installation is done. Activate the Conda environment:
 conda activate hocort
 ```
 
-Then run it using the following command:
+Run HoCoRT using the following command:
 ```
 hocort
 ```
