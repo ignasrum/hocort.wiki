@@ -26,7 +26,7 @@ Now download the necessary files:
 wget https://raw.githubusercontent.com/ignasrum/hocort/main/install.sh && wget https://raw.githubusercontent.com/ignasrum/hocort/main/environment.yml
 ```
 
-After downloading the files, you are able to run the installation bash script to install HoCoRT:
+After downloading the files, run the installation bash script to install HoCoRT:
 ```
 chmod +x install.sh && ./install.sh
 ```
