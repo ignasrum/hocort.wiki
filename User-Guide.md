@@ -20,29 +20,20 @@ hocort
 ```
 
 # Manual Installation
-First you should install conda and create a conda environment:
+First ensure that there is no conda environment called "hocort". <br>
+Now download the necessary files:
 ```
-conda create --name hocort
+wget https://raw.githubusercontent.com/ignasrum/hocort/main/install.sh && wget https://raw.githubusercontent.com/ignasrum/hocort/main/environment.yml
 ```
 
-Activate the conda environment:
+After downloading the files, you are able to run the installation bash script to install HoCoRT:
+```
+chmod +x install.sh && ./install.sh
+```
+
+The installation is done. Activate the Conda environment:
 ```
 conda activate hocort
-```
-
-At this point you may install all the required conda dependencies. You may execute the setup.sh script to do so. It is located at the root of the HoCoRT directory:
-```
-wget https://raw.githubusercontent.com/ignasrum/hocort/main/setup.sh && chmod +x setup.sh && ./setup.sh
-```
-
-Now install HoCoRT using the following command:
-```
-pip install "git+https://github.com/ignasrum/hocort.git"
-```
-
-After installing all the tools and dependencies you may need to deactivate and reactivate the conda environment for Python to pick up pysam and other dependencies:
-```
-conda deactivate && conda activate hocort
 ```
 
 Then run it using the following command:
