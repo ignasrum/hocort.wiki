@@ -8,7 +8,7 @@
 * [Advanced usage](#advanced-usage)
 
 # Installation through bioconda
-NOT AVAILABLE ON BIOCONDA YET
+[![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/hocort/README.html)
 
 Install through bioconda:
 ```
