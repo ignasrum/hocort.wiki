@@ -1,8 +1,9 @@
 # Contents
 * [Adding support for an aligner/classifier](#adding-support-for-an-alignerclassifier)
 * [Adding a pipeline](#adding-a-pipeline)
-* [How to contribute](#how-to-contribute)
 * [Create tests](#create-tests)
+* [How to contribute](#how-to-contribute)
+* [Note on logging](#note-on-logging)
 
 # Adding support for an aligner/classifier
 All aligner classes are in hocort/aligners.
@@ -37,3 +38,12 @@ The tests are implemented using pytest.
 First, fork the project.
 Implement the changes, and run tests using pytest.
 Submit a pull request if the tests pass.
+
+# Note on logging
+All parts of HoCoRT utilize the default Python package called logging to log information.
+The logging module is initialized by hocort/logging.py in hocort/interface.py.
+To obtain the logger in a certain file you created, run the following code:
+```
+import logging
+logger = logging.getLogger(__file__)
+```
