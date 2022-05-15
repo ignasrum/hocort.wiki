@@ -41,6 +41,7 @@ The tests are implemented using pytest.
 First, fork the project.
 Implement the changes, and run tests using pytest.
 Submit a pull request if the tests pass.
+Don't forget to describe what you have done.
 
 # Docstrings
 All the functions of HoCoRT have docstrings.
